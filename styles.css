@@ -1,0 +1,61 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 8%);
+}
+
+.card {
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 15px;    
+    text-align: center;
+}
+
+.profile img {
+    border-radius: 50%;
+    width: 100px;
+    margin-top: 3rem;
+}
+
+.profile h1 {
+    font-weight: 400;
+}
+
+.profile h2 {
+    color: hsl(75, 94%, 57%);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+}
+
+.profile p {
+    font-weight: 400;
+}
+
+.social-links {
+    margin: 2.5rem 0.5rem;
+}
+
+.social-box a {
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+    padding: 1rem 7rem;
+    text-decoration: none;
+    background-color: hsl(0, 0%, 20%);
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    margin: 1rem 2rem;
+}
+
+.social-box a:active {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 12%);;
+}
