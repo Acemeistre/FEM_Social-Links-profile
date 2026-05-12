@@ -55,7 +55,13 @@
     margin: 1rem 2rem;
 }
 
+.social-box a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 12%);
+}
+
 .social-box a:active {
     background-color: hsl(75, 94%, 57%);
-    color: hsl(0, 0%, 12%);;
+    color: hsl(0, 0%, 12%);
+    transform: scale(0.96);
 }
